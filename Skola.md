@@ -1,1 +1,1 @@
-Förskolan First Step, Ligger i Stockholm, 100 barn och det är en friskola
+Förskolan First Step, Ligger i Brighton, 100 barn och det är en friskola
